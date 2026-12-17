@@ -26,7 +26,7 @@ GCLB has **no website yet**. The project is now the **main Gulf Coast Limb and B
 ```
 /                           GCLB home: O&P practice, Gulfport MS
 /prosthetics                Lower/upper limb prostheses, sockets, liners, repairs/adjustments
-/orthotics                  Custom AFO, KAFO, spinal (TLSO/LSO), upper-extremity, custom foot orthotics
+/orthotics                  Custom AFO, KAFO, **Ottobock C-Brace®** (microprocessor KAFO), **RGOs**, spinal (TLSO/LSO), upper-extremity, custom foot orthotics
 /bracing                    Off-the-shelf & post-op braces, CAM boots
 /diabetic-footwear          Diabetic shoes & inserts, compression garments
 /wound-care                 GulfCoast PostOp Kit landing page (layout from §4)
@@ -41,7 +41,7 @@ GCLB has **no website yet**. The project is now the **main Gulf Coast Limb and B
 /privacy  /notice-of-privacy-practices  /accessibility
 /portal                     (phase 2)
 ```
-**Not offered (confirmed 2026-12-17): cranial helmets/remolding orthoses and mastectomy products (breast prostheses, post-mastectomy bras).** Don't mention them anywhere on the site. The four service categories above are kept unless the user says otherwise.
+**Not offered (confirmed 2026-12-17): cranial helmets/remolding orthoses, protective helmets and mastectomy products (breast prostheses, post-mastectomy bras).** Don't mention them anywhere on the site. The four service categories above are kept unless the user says otherwise.
 
 ### Main home page (O&P)
 1. Header: logo · Services menu · Wound Care · Physicians · Patients · About · Contact · **Call 228-864-4512**
