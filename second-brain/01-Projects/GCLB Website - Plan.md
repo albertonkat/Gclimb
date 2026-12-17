@@ -55,16 +55,19 @@ GCLB has **no website yet**. The project is now the **main Gulf Coast Limb and B
 9. Map + hours + contact
 10. Footer (business-card swoosh)
 
-### Service area (received 2026-12-17: "wider" than Harrison/Hancock/Jackson)
+### Service area (confirmed 2026-12-17)
 
-**Site wording (default):** "Serving the Mississippi Gulf Coast and surrounding areas, from our office in Gulfport."
+**All of South Mississippi:** north to Hattiesburg, east to the Alabama line, west to the Louisiana line. **Mississippi only; no AL or LA patients listed.**
 
-Proposed list of cities and areas for the Contact page and SEO (the user hasn't confirmed it):
-- **Mississippi Gulf Coast:** Gulfport, Biloxi, D'Iberville, Long Beach, Pass Christian, Bay St. Louis, Waveland, Diamondhead, Ocean Springs, Gautier, Pascagoula, Moss Point
-- **Inland Mississippi:** Wiggins (Stone Co.), Lucedale (George Co.), Picayune/Poplarville (Pearl River Co.), Hattiesburg (Pine Belt)
-- **Neighboring states (only if GCLB serves patients there):** Mobile/Baldwin Co., AL; Slidell/St. Tammany Parish, LA
+**Site wording:** "Serving South Mississippi, from the Gulf Coast to Hattiesburg and from the Louisiana line to the Alabama line, from our office in Gulfport."
 
-**Before listing AL or LA:** Alabama and Louisiana license O&P practitioners and facilities separately from Mississippi, and Medicaid in those states is separate too. List those areas only if GCLB is licensed and enrolled there. Otherwise keep the wording to Mississippi.
+**10 counties:** Hancock, Harrison, Jackson (coast) · Pearl River, Stone, George · Lamar, Forrest, Perry, Greene
+
+**Cities for the Contact page and SEO:**
+- **Coast:** Gulfport, Biloxi, D'Iberville, Long Beach, Pass Christian, Bay St. Louis, Waveland, Diamondhead, Ocean Springs, Gautier, Pascagoula, Moss Point
+- **Inland:** Picayune, Poplarville, Wiggins, Lucedale, Leakesville, Hattiesburg, Petal, Purvis, Lumberton, Richton, Beaumont, New Augusta
+
+Optional: a simple service-area map on the Contact page with the 10 counties shaded.
 
 ### Insurance accepted (received 2026-12-17)
 
@@ -269,7 +272,7 @@ Footer/section dividers can reuse the business card's **green-and-blue swoosh**.
 - [x] Logo files, brand colors, fonts *(horizontal + transparent versions still wanted)*
 - [x] Official name, address, phone, fax, email
 - [x] Hours: **Monday–Friday, 9 AM–5 PM**
-- [~] Service area: "wider" than the three coast counties; default wording + proposed city list in §0. *Confirm the cities and whether AL/LA are included.*
+- [x] Service area: South Mississippi, Gulf Coast to Hattiesburg, LA line to AL line (10 counties, §0)
 - [x] Email for website: info@gclimbandbrace.com (see §0; optional referrals@ shared mailbox)
 - [ ] Short bio / photo of Alberto (CPO credentials, years of experience) for /about
 - [ ] NPI, accreditation body and status, licensed states
