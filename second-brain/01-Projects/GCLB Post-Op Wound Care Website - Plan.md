@@ -121,8 +121,49 @@ Use only products GCLB actually stocks. Starting point, based on the codes on St
 
 ## 8. Information needed from GCLB
 
-- [ ] Logo files, brand colors, fonts (or approval to create them)
-- [ ] Official name, address(es), phone, fax, hours, service area (counties/cities)
+### Received 2026-12-17 (from business card + logo files)
+
+**Business:** Gulf Coast Limb and Brace
+**Address:** 4420 15th St, Gulfport, MS 39501
+**Office:** 228-864-4512 · **Fax:** 228-864-5339 · **Email:** gclimb@cableone.net
+**Team:**
+- Alberto Alvarez, Certified Orthotist/Prosthetist
+- Cathy Collins, Office Manager
+- Jasmine Swanier, Administrative Assistant
+
+**Logo files** (in `gclb-website/assets/brand/`):
+- `gclb-logo-stacked.png`: white background, 2812×2041
+- `gclb-logo-stacked-gray-bg.jpg`
+- `gclb-logo.eps`: vector master; convert to SVG for the web
+- `gclb-business-card.png`
+
+**Still needed:** a horizontal logo version (icon left, wordmark right, like the business card) for the site header, and a transparent PNG/SVG.
+
+**Brand colors** (sampled from the logo):
+
+| Role | Color | Hex (approx.) |
+|---|---|---|
+| Primary / headings ("Gulf") | Deep navy | `#062942` |
+| Accent blue (wave highlight) | Gulf blue | `#0280B3` |
+| Dark ocean | Ocean navy | `#05324F` |
+| Secondary ("Coast", buttons) | Coast green | `#3A9A1C` (light `#5CC21E`, dark `#0C520B`) |
+| Accent / tagline / CTA highlights | Sunset orange | `#F08A35` (deep `#F1632E`) |
+| Sun highlight (sparingly) | Sun yellow | `#FDDE16` |
+| Background | White / off-white | `#FFFFFF` / `#F4F5F4` |
+
+Footer/section dividers can reuse the business card's **green-and-blue swoosh**.
+
+**Fonts** (closest free web fonts; confirm with the logo designer if possible):
+- Headings: a classical small-caps serif like the "GulfCoast" wordmark → **Marcellus SC** or **Cinzel**. Use only for large headings.
+- Body / UI / tagline style: geometric sans like "LIMB AND BRACE" → **Montserrat**.
+
+### Checklist
+
+- [x] Logo files, brand colors, fonts *(horizontal + transparent versions still wanted)*
+- [x] Official name, address, phone, fax, email
+- [ ] Hours, service area (counties/cities), any other locations
+- [ ] Email for website use: consider a domain email (e.g. `referrals@<gclb-domain>`) rather than the cableone.net address
+- [ ] Short bio / photo of Alberto (CPO credentials, years of experience) for /about
 - [ ] NPI, accreditation body and status, licensed states
 - [ ] Payers in network (Medicare, Medicaid MS/AL/LA, commercial)
 - [ ] Wound care products actually stocked + manufacturer/supply agreement
