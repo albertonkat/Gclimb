@@ -291,3 +291,4 @@ form input:focus, form select:focus, form textarea:focus { outline: 3px solid rg
 }
 .product-grid img.contain { object-fit: contain; background: #fff; padding: 12px; }
 .kit-hero { width: 100%; max-width: 460px; height: auto; display: block; margin: 0 auto; }
+.bundle-photo { width: 100%; max-width: 560px; height: auto; display: block; margin: 0 auto; }

@@ -1,3 +1,9 @@
 [build]
   command = "python3 build.py"
   publish = "site"
+
+# Short link printed as a QR code on the GulfCoast PostOp Kit box. Keep it working.
+[[redirects]]
+  from = "/kit"
+  to = "/wound-care/for-patients/"
+  status = 301
