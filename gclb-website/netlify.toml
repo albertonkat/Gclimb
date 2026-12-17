@@ -2,6 +2,13 @@
   command = "python3 build.py"
   publish = "site"
 
+# Website chat assistant: netlify/functions/chat (served at /api/chat).
+# Set ANTHROPIC_API_KEY in Netlify > Site configuration > Environment variables.
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+
 # Short link printed as a QR code on the GulfCoast PostOp Kit box. Keep it working.
 [[redirects]]
   from = "/kit"
