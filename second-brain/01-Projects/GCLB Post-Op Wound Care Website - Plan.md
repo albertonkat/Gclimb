@@ -141,6 +141,29 @@ Use only products GCLB actually stocks. Starting point, based on the codes on St
 
 ---
 
+## 9b. Second reference: MiroDX (mirodx.com)
+
+MiroDX makes and ships its own "CareKits." Like Strata, it leaves billing to the prescribing practice. Its site is more polished and patient-friendly than Strata's. Borrow these **ideas**, but not its wording or trademarks (VERIS™, CareKit, CareKit Connect, "Angel"):
+
+| MiroDX feature | GCLB version | Section to update |
+|---|---|---|
+| **"Who are you?" split** right after the hero: *I'm a Provider* / *I'm a Patient* cards | Add as section 2b on Home. Each card links to /for-practices or /for-patients. | §4 |
+| **4-stage onboarding:** Discover → Evaluate → Onboard → Order | Use for "Getting started" on /for-practices: intro call → referral packet → set up fax/e-order → first patient | §4 row 10 |
+| **Order by fax or email, "arrives in about 2 days"** | State GCLB's real turnaround (local delivery is a selling point) | §4, /contact |
+| **Patient page:** what's in my kit, step-by-step videos, printed instructions, 4-step "Rx → Deliver → Use → Connect" | Build /for-patients the same way. Record short dressing-change videos per kit type. | §3 |
+| **Patient FAQ** (getting it wet, how often to change, what if it sticks, redness/heat → call your provider, disposal) | Add these to the patient FAQ in §6 | §6 |
+| **Virtual nurse check-ins** ("CareKit Connect"): delivery confirmation, concerns sent to the clinic | **GCLB follow-up program:** a staff call or text after delivery, then monthly. Confirms supplies, sends wound concerns to the surgeon, and documents ongoing need for refills. This also produces the refill documentation the LCD requires. | §4 row 7, §6 |
+| **Clinical resources page** that labels evidence honestly (component studies vs. whole-kit data vs. single cases) plus references | Add /clinical-resources later. Only cite studies for products GCLB actually supplies, and copy MiroDX's "individual results vary / not FDA-cleared claims" honesty. | §3 |
+| **ERAS® angle:** kit carries enhanced-recovery goals into the home | Good hook for ortho/spine surgeons. Write GCLB's own version and include the ERAS® trademark disclaimer. | §4 |
+| **"Do not submit PHI through site forms" notice** | Use the same notice on GCLB's contact form | §7 |
+| **Leadership/credentials section** | /about: CPO credentials, accreditation, years serving the Gulf Coast | §3 |
+
+**Skip:** MiroDX's "Ask yourself" comparison table (pure marketing) and its line "Improving Provider Economics." The second has the same kickback concern noted in §1.
+
+Updated sitemap additions: `/clinical-resources`, plus a `/for-patients/videos` section.
+
+---
+
 ## 10. Next steps
 
 1. Fill in §8.
