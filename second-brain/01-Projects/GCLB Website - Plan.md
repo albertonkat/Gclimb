@@ -178,8 +178,6 @@ The item numbers and HCPCS codes below come from CellEra's *2023 Vitále Product
 | Secondary: silicone cover | Vitále Silicone Cover Dressings | 24704 3.5×4 / 24707 6×7 | A6203 / A6204 |
 | Secondary: adhesive island | Vitále Cover Dressings | 24502 2×2 · 24504 4×4 · 24506 6×6 | A6219 |
 | | | 24544 4×14 | A6220 |
-| Secondary: **post-op incision** | Vitále Composite Post-Op Dressings (long strips for incisions; good for TKA/spine) | 24106 4×6 | A6203 |
-| | | 24110 4×10 · 24114 4×14 | A6204 |
 
 ### Other Vitále lines GCLB could add later (chronic wounds)
 - Foam
