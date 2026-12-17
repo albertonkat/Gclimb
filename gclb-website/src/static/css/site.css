@@ -277,3 +277,16 @@ form input:focus, form select:focus, form textarea:focus { outline: 3px solid rg
   .site-header .container { margin: 0 10px; padding: 6px 8px 6px 14px; gap: 8px; }
   .map-card, .map-card iframe { min-height: 320px; }
 }
+
+/* Photos */
+.hero-photo { width: 100%; height: 520px; object-fit: cover; object-position: center 35%; border-radius: var(--radius); display: block; }
+.rounded-photo { width: 100%; height: auto; border-radius: var(--radius); display: block; }
+.product-grid figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.product-grid img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
+.product-grid figcaption { padding: 14px 18px; font-weight: 500; }
+.split-media { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center; }
+@media (max-width: 860px) {
+  .hero-photo { height: 380px; }
+  .split-media { grid-template-columns: 1fr; }
+}
+.product-grid img.contain { object-fit: contain; background: #fff; padding: 12px; }
