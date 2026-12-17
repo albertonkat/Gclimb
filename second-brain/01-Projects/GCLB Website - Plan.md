@@ -55,6 +55,17 @@ GCLB has **no website yet**. The project is now the **main Gulf Coast Limb and B
 9. Map + hours + contact
 10. Footer (business-card swoosh)
 
+### Service area (received 2026-12-17: "wider" than Harrison/Hancock/Jackson)
+
+**Site wording (default):** "Serving the Mississippi Gulf Coast and surrounding areas, from our office in Gulfport."
+
+Proposed list of cities and areas for the Contact page and SEO (the user hasn't confirmed it):
+- **Mississippi Gulf Coast:** Gulfport, Biloxi, D'Iberville, Long Beach, Pass Christian, Bay St. Louis, Waveland, Diamondhead, Ocean Springs, Gautier, Pascagoula, Moss Point
+- **Inland Mississippi:** Wiggins (Stone Co.), Lucedale (George Co.), Picayune/Poplarville (Pearl River Co.), Hattiesburg (Pine Belt)
+- **Neighboring states (only if GCLB serves patients there):** Mobile/Baldwin Co., AL; Slidell/St. Tammany Parish, LA
+
+**Before listing AL or LA:** Alabama and Louisiana license O&P practitioners and facilities separately from Mississippi, and Medicaid in those states is separate too. List those areas only if GCLB is licensed and enrolled there. Otherwise keep the wording to Mississippi.
+
 ### Insurance accepted (received 2026-12-17)
 
 | Group | Plans |
@@ -258,7 +269,7 @@ Footer/section dividers can reuse the business card's **green-and-blue swoosh**.
 - [x] Logo files, brand colors, fonts *(horizontal + transparent versions still wanted)*
 - [x] Official name, address, phone, fax, email
 - [x] Hours: **Monday–Friday, 9 AM–5 PM**
-- [ ] Service area (counties/cities), any other locations
+- [~] Service area: "wider" than the three coast counties; default wording + proposed city list in §0. *Confirm the cities and whether AL/LA are included.*
 - [x] Email for website: info@gclimbandbrace.com (see §0; optional referrals@ shared mailbox)
 - [ ] Short bio / photo of Alberto (CPO credentials, years of experience) for /about
 - [ ] NPI, accreditation body and status, licensed states
