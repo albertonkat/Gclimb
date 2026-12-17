@@ -51,9 +51,27 @@ GCLB has **no website yet**. The project is now the **main Gulf Coast Limb and B
 5. Feature band: GulfCoast PostOp Kit + post-op brace bundle → /wound-care
 6. How a visit works: Rx from your doctor → evaluation/casting → fitting → follow-up
 7. Meet Alberto (CPO)
-8. Insurance accepted (list TBD)
+8. Insurance accepted (see list below)
 9. Map + hours + contact
 10. Footer (business-card swoosh)
+
+### Insurance accepted (received 2026-12-17)
+
+| Group | Plans |
+|---|---|
+| Medicare & Medicare Advantage | Medicare · Humana · WellCare · HealthSpring · United (UnitedHealthcare) |
+| Mississippi Medicaid & CCOs | MS Medicaid · Magnolia Health · Molina |
+| Commercial | Blue Cross Blue Shield · Anthem · Aetna PPO plans · Cigna PPO plans · United · Ambetter · Curative |
+| Military & Veterans | TRICARE · VA Community Care |
+| Other | Workers' Compensation · Physician Care Network · Synapse · SAS |
+
+*Grouping is a best guess; several plans span groups (e.g. United and Humana have both commercial and Medicare plans). Confirm the exact names of "SAS," "Synapse" and "Physician Care Network" before publishing.*
+
+**On the website:**
+- Heading: "Insurance we work with," followed by the list as **plain text**. Insurer logos need each company's permission.
+- Add a line: "Coverage varies by plan. Call 228-864-4512 and we'll verify your benefits before your visit."
+- Note "Aetna and Cigna: PPO plans" exactly as GCLB states it.
+- Shown on: Home (short version with a link), /patients (full list), /physicians, /wound-care/for-practices.
 
 ### Email
 - Public email on the site: **info@gclimbandbrace.com**. (The user typed "gclimbanbrace"; assumed to be a typo for the domain they own. Confirm.)
@@ -244,7 +262,7 @@ Footer/section dividers can reuse the business card's **green-and-blue swoosh**.
 - [x] Email for website: info@gclimbandbrace.com (see §0; optional referrals@ shared mailbox)
 - [ ] Short bio / photo of Alberto (CPO credentials, years of experience) for /about
 - [ ] NPI, accreditation body and status, licensed states
-- [ ] Payers in network (Medicare, Medicaid MS/AL/LA, commercial)
+- [x] Payers in network: see §0 "Insurance accepted"
 - [x] Wound care products: CellEra Vitále® line (see §5). *Still need: CellEra account/agreement + current product guide.*
 - [x] Kit name: **GulfCoast PostOp Kit** (decided 2026-12-17). Brace bundle: **GulfCoast PostOp Kit + Brace**. Run a USPTO search before printing labels.
 - [ ] Photos: kit, team, location (or stock photos)
