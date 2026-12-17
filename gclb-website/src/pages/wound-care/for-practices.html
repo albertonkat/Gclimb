@@ -46,7 +46,10 @@
       <div class="card">
         <h3>Send an order</h3>
         <p><strong>Fax:</strong> {{fax}}<br><strong>Email:</strong> <a href="mailto:{{email}}">{{email}}</a> (use encrypted email when sending patient information)<br><strong>Questions:</strong> <a href="tel:{{phone_href}}">{{phone}}</a></p>
-        <a class="btn btn-primary" href="#intro">Request a referral packet</a>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/forms/gclb-wound-care-order.pdf" download>Download the order form (PDF)</a>
+          <a class="btn btn-outline" href="#intro">Request a referral packet</a>
+        </div>
       </div>
     </div>
   </div>
