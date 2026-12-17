@@ -7,7 +7,7 @@ tags: [moc, projects]
 > Active projects — things with a deadline or clear finish line.
 
 ## Active
-- [[01-Projects/GCLB Post-Op Wound Care Website - Plan]]
+- [[01-Projects/GCLB Website - Plan]]
 - [[01-Projects/gclimb - Healthcare IoT Hub]]
 
 ## Someday / Maybe

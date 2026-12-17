@@ -5,10 +5,59 @@ created: 2026-12-17
 tags: [gclb, website, wound-care, marketing]
 ---
 
-# GCLB Post-Op Wound Care Website — Plan
+# GCLB Website (O&P + Post-Op Wound Care) — Plan
 
 Reference site: StrataHeal (stratasurgicalsupplies.com), a post-op wound care kit program aimed at surgical practices.
 Goal: build a Gulf Coast Limb & Brace (GCLB) site with the same **structure and flow**. All copy, branding and images are GCLB's own. Do not reuse Strata's text or logo. GCLB will stock the same **CellEra Vitále®** products (see §5), so naming Vitále on the site is fine once GCLB has its own CellEra account. Ask CellEra for permission to use their marketing and product images.
+
+---
+
+## 0. Scope update (2026-12-17): full GCLB website
+
+GCLB has **no website yet**. The project is now the **main Gulf Coast Limb and Brace website** for the orthotics and prosthetics business. The post-op wound care program (GulfCoast PostOp Kit) is **one section of it**.
+
+- **Domain:** `gclimbandbrace.com`. GCLB already owns it; it's used for Microsoft 365 email (Alberto@gclimbandbrace.com).
+  - Site URL: `https://gclimbandbrace.com` (and `www`)
+  - Wound care section: `gclimbandbrace.com/wound-care`
+- **DNS warning:** when pointing the domain at the web host, **add only the website records** (A/ALIAS for the root domain, CNAME for `www`). **Do not change the nameservers or MX/TXT records**, or Microsoft 365 email will break. First find out where the domain is registered (Microsoft 365 admin → Settings → Domains shows the DNS host).
+- **Hosting:** Netlify (free tier is enough for a static site), connected to this GitHub repo.
+
+### Full-site sitemap
+```
+/                           GCLB home: O&P practice, Gulfport MS
+/prosthetics                Lower/upper limb prostheses, sockets, liners, repairs/adjustments
+/orthotics                  Custom AFO, KAFO, spinal (TLSO/LSO), upper-extremity, cranial*, custom foot orthotics
+/bracing                    Off-the-shelf & post-op braces, CAM boots
+/diabetic-footwear          Diabetic shoes & inserts, compression garments
+/wound-care                 GulfCoast PostOp Kit landing page (layout from §4)
+  /wound-care/for-practices   ordering, documentation, referral form
+  /wound-care/for-patients    kit how-to, videos, FAQ
+  /wound-care/products        Vitále products + HCPCS (§5)
+  /wound-care/clinical-resources
+/physicians                 Referrals for ALL services (O&P Rx requirements, fax, forms)
+/patients                   What to expect at the first visit, insurance, forms, FAQ
+/about                      Alberto Alvarez, CPO; team; GCLB story
+/contact                    Address, map, phone, fax, email, hours
+/privacy  /notice-of-privacy-practices  /accessibility
+/portal                     (phase 2)
+```
+*Services marked are **assumed** (the user hasn't confirmed the list). Remove anything GCLB doesn't offer, e.g. cranial helmets.
+
+### Main home page (O&P)
+1. Header: logo · Services menu · Wound Care · Physicians · Patients · About · Contact · **Call 228-864-4512**
+2. Hero: "Prosthetics, orthotics and bracing on the Mississippi Gulf Coast." Buttons: Request an appointment / Send a referral
+3. Services grid: Prosthetics · Custom Orthotics · Bracing · Diabetic Footwear · **Post-Op Wound Care (new)**
+4. Why GCLB: a certified orthotist/prosthetist on staff, custom fabrication, local, insurance handled
+5. Feature band: GulfCoast PostOp Kit + post-op brace bundle → /wound-care
+6. How a visit works: Rx from your doctor → evaluation/casting → fitting → follow-up
+7. Meet Alberto (CPO)
+8. Insurance accepted (list TBD)
+9. Map + hours + contact
+10. Footer (business-card swoosh)
+
+### Email
+- Public email on the site: **info@gclimbandbrace.com**. (The user typed "gclimbanbrace"; assumed to be a typo for the domain they own. Confirm.)
+- Optional: a **shared mailbox** such as `referrals@gclimbandbrace.com` for referral-form notifications. Shared mailboxes are free (no license) in the Microsoft 365 admin center: Teams & groups → Shared mailboxes. Cathy and Jasmine can be given access. The user creates it; Claude can't create mailboxes through the connector.
 
 ---
 
@@ -190,15 +239,18 @@ Footer/section dividers can reuse the business card's **green-and-blue swoosh**.
 
 - [x] Logo files, brand colors, fonts *(horizontal + transparent versions still wanted)*
 - [x] Official name, address, phone, fax, email
-- [ ] Hours, service area (counties/cities), any other locations
-- [ ] Email for website use: consider a domain email (e.g. `referrals@<gclb-domain>`) rather than the cableone.net address
+- [x] Hours: **Monday–Friday, 9 AM–5 PM**
+- [ ] Service area (counties/cities), any other locations
+- [x] Email for website: info@gclimbandbrace.com (see §0; optional referrals@ shared mailbox)
 - [ ] Short bio / photo of Alberto (CPO credentials, years of experience) for /about
 - [ ] NPI, accreditation body and status, licensed states
 - [ ] Payers in network (Medicare, Medicaid MS/AL/LA, commercial)
 - [x] Wound care products: CellEra Vitále® line (see §5). *Still need: CellEra account/agreement + current product guide.*
 - [x] Kit name: **GulfCoast PostOp Kit** (decided 2026-12-17). Brace bundle: **GulfCoast PostOp Kit + Brace**. Run a USPTO search before printing labels.
 - [ ] Photos: kit, team, location (or stock photos)
-- [ ] Domain: existing GCLB site, or a new subdomain like `woundcare.<gclb-domain>`
+- [x] Domain: gclimbandbrace.com (owned, email only; no website yet). Wound care at /wound-care
+- [ ] Confirm the list of O&P services (§0 assumes all four categories)
+- [ ] Where the domain's DNS is hosted (for pointing it at Netlify)
 - [ ] Who receives contact-form and referral submissions
 
 ---
