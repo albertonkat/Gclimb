@@ -164,6 +164,47 @@ Updated sitemap additions: `/clinical-resources`, plus a `/for-patients/videos` 
 
 ---
 
+## 9c. Confirmed feature list (decided 2026-12-17)
+
+All eight candidate features are **in**. The provider portal goes in phase 2.
+
+| # | Feature | Where it lives | What it needs | Phase |
+|---|---|---|---|---|
+| 1 | **Provider / Patient split**: two cards under the hero | Home | Two card graphics + short blurbs | 1 |
+| 2 | **Patient how-to page**: kit contents, dressing-change videos, printable instructions, patient FAQ | /for-patients, /for-patients/videos | One video per kit type (phone video is fine), PDF instruction sheets, FAQ from §6 + §9b | 1 |
+| 3 | **Follow-up check-ins**: GCLB staff call/text after delivery, then monthly; wound concerns go to the surgeon; refill need documented | Described on Home ("How it works" step 3), /for-practices, /for-patients | Internal process: who calls, script, where notes are logged, how concerns reach the surgeon. The website only *describes* it. | 1 (process must exist before launch) |
+| 4 | **Clinical resources**: references, case photos (with consent), ERAS® section, evidence-type labels | /clinical-resources | Studies for the products GCLB actually stocks; signed photo consents; ERAS® trademark disclaimer; "individual results vary" language | 1 (can start small) |
+| 5 | **Online referral form**: HIPAA-compliant, plus fax/email backup | /for-practices (form), /contact (fax/email) | HIPAA form vendor with a signed **BAA** (e.g. Jotform HIPAA or Formstack); secure fax number; who gets notified. Fields: practice/NPI, patient demographics + insurance, surgery date, wound type/location/size/drainage, primary + secondary dressing, change frequency, brace order (optional), signature. | 1 |
+| 6 | **Provider portal login**: practices track orders and deliveries | /portal (separate app) | Either use the ordering portal from GCLB's billing/DME software, if it has one (cheapest), or build a custom app later. Needs logins, HIPAA hosting and a BAA. | **2** (a "Portal coming soon" link or hidden until ready) |
+| 7 | **Products + HCPCS page** | /products | Final stocked product list; codes checked against the current HCPCS file (§5) | 1 |
+| 8 | **Brace + wound care bundle** | Home highlight section, /for-practices, /orthotics-prosthetics | List of bundle examples (e.g. TKA: post-op knee brace + incision kit; foot/ankle: CAM boot + dressings); a checkbox on the referral form to add a brace | 1 |
+
+### Updated home page order
+1. Top bar (phone · fax · **Send a Referral** · *Provider Login* in phase 2)
+2. Hero
+3. **I'm a Provider / I'm a Patient** cards (#1)
+4. Problem cards
+5. Benefits
+6. **Brace + wound care bundle** highlight (#8)
+7. Meet the kit → link to /products (#7)
+8. How it works: Order → Deliver → **Follow-up check-ins** (#3)
+9. Why GCLB
+10. ERAS® / clinical evidence teaser → /clinical-resources (#4)
+11. Compliance / audit-ready
+12. FAQ
+13. Referral CTA (#5) + contact
+14. Footer
+
+### Final sitemap
+```
+/  /for-practices  /for-patients  /for-patients/videos  /products
+/clinical-resources  /orthotics-prosthetics  /about  /contact
+/privacy  /notice-of-privacy-practices  /accessibility
+/portal   (phase 2)
+```
+
+---
+
 ## 10. Next steps
 
 1. Fill in §8.
