@@ -27,8 +27,8 @@ SITE = {
     "phone_href": "+12288644512",
     "fax": "228-864-5339",
     "email": "info@gclimbandbrace.com",
-    "street": "4420 15th St",
-    "city": "Gulfport, MS 39501",
+    "street": "3506 Washington Ave, Suite D",
+    "city": "Gulfport, MS 39507",
     "hours": "Mon–Thu 9–11:30 AM & 1–5 PM · Fri 9–11:30 AM (afternoons by appointment)",
     "url": "https://gclimbandbrace.com",
 }
@@ -112,7 +112,7 @@ def render(meta, body):
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&family=Geologica:wght@300;400;500;600&family=Marcellus+SC&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
 <script type="application/ld+json">
-{{"@context":"https://schema.org","@type":"MedicalBusiness","name":"{s['name']}","telephone":"{s['phone']}","faxNumber":"{s['fax']}","email":"{s['email']}","url":"{s['url']}","address":{{"@type":"PostalAddress","streetAddress":"{s['street']}","addressLocality":"Gulfport","addressRegion":"MS","postalCode":"39501","addressCountry":"US"}},"openingHours":["Mo-Th 09:00-11:30","Mo-Th 13:00-17:00","Fr 09:00-11:30"]}}
+{{"@context":"https://schema.org","@type":"MedicalBusiness","name":"{s['name']}","telephone":"{s['phone']}","faxNumber":"{s['fax']}","email":"{s['email']}","url":"{s['url']}","address":{{"@type":"PostalAddress","streetAddress":"{s['street']}","addressLocality":"Gulfport","addressRegion":"MS","postalCode":"39507","addressCountry":"US"}},"openingHours":["Mo-Th 09:00-11:30","Mo-Th 13:00-17:00","Fr 09:00-11:30"]}}
 </script>
 </head>
 <body>
