@@ -359,6 +359,32 @@ All eight candidate features are **in**. The provider portal goes in phase 2.
 
 ---
 
+## 9d. Local competitor: ForMotion Gulfport (reviewed 2026-12-17)
+
+formotion.com/en-us/locations/formotion-clinic-gulfport-ms. The clinic is 10382 Express Dr, Gulfport (formerly AALOS), part of a global O&P network. Hours are M–F 8–4:30. Practitioners are shared with Mobile and Daphne.
+
+**What their page does well (borrow the ideas, not the wording):**
+- Long, specific service lists (AFO, KAFO, scoliosis, myoelectric, microprocessor, etc.). Good for Google searches.
+- Local-SEO copy ("serving the Mississippi Gulf Coast").
+- FAQ: free consultation, follow-ups included, easy to find/parking, digital scanning.
+- "Request an appointment" form.
+- Patient testimonials section.
+
+**Where GCLB can stand out:**
+- Locally owned, with one practitioner who sees you every time (confirm GCLB is independent and locally owned).
+- Post-op wound care + brace bundle. ForMotion has nothing like it.
+- Insurance list on the page. ForMotion's location page has none.
+- Open until 5 PM.
+
+**Proposed site changes (pending the user's answers):**
+1. Expand the Prosthetics/Orthotics pages with detailed item lists, **only for items GCLB provides**.
+2. Add FAQ answers on free consultation, digital scanning, parking/directions, and follow-ups being included.
+3. Add a non-PHI "Request an appointment" form.
+4. Add a testimonials section, **real patient quotes only, with written permission**.
+5. Add a "Locally owned in Gulfport" message, if true.
+
+---
+
 ## 10. Next steps
 
 1. Fill in §8.
