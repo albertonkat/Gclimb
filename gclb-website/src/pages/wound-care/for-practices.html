@@ -1,0 +1,87 @@
+<!-- title: For Practices | GulfCoast PostOp Kit Ordering -->
+<!-- description: How to order the GulfCoast PostOp Kit: documentation requirements, getting started, and fax/email ordering for physician practices in South Mississippi. -->
+<!-- nav: wound-care -->
+
+<section class="hero small">
+  <div class="container"><div>
+    <div class="breadcrumb"><a href="/">Home</a> › <a href="/wound-care/">Post-Op Wound Care</a> › For Practices</div>
+    <span class="eyebrow">For practices</span>
+    <h1>Ordering the GulfCoast PostOp Kit</h1>
+    <p class="lead">You choose the dressings. We handle verification, delivery, insurance billing and patient follow-up.</p>
+  </div></div>
+  {{waves}}
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head"><h2>Getting started</h2></div>
+    <div class="grid grid-4 steps">
+      <div class="step"><span class="num">01</span><h3>Intro call</h3><p>A short call with our team to walk through the kit and the bundle options.</p></div>
+      <div class="step"><span class="num">02</span><h3>Referral packet</h3><p>We send our order form, documentation checklist and product list.</p></div>
+      <div class="step"><span class="num">03</span><h3>Set up ordering</h3><p>Pick fax or email ordering and tell us who our contact is in your office.</p></div>
+      <div class="step"><span class="num">04</span><h3>First patient</h3><p>Send an order. We verify, deliver and keep you updated.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-soft">
+  <div class="container split" style="align-items:start">
+    <div>
+      <h2>What we need with each order</h2>
+      <p>Medicare and most payers cover surgical dressings only when the medical record supports them. Please include:</p>
+      <ul class="checklist">
+        <li>Patient demographics and insurance</li>
+        <li>Procedure and date of surgery (or debridement)</li>
+        <li>Wound type and location</li>
+        <li>Wound size (length × width × depth) and amount of drainage</li>
+        <li>Primary and secondary dressings, sizes and change frequency</li>
+        <li>Expected duration of need</li>
+        <li>Known allergies, <strong>including bovine (cow) collagen</strong></li>
+        <li>Signed and dated physician order</li>
+        <li><em>Optional:</em> post-op brace order to bundle with the kit</li>
+      </ul>
+      <p class="form-note">Wounds are re-evaluated at least monthly. Refills need updated wound information from the treating provider.</p>
+    </div>
+    <div>
+      <div class="card">
+        <h3>Send an order</h3>
+        <p><strong>Fax:</strong> {{fax}}<br><strong>Email:</strong> <a href="mailto:{{email}}">{{email}}</a> (use encrypted email when sending patient information)<br><strong>Questions:</strong> <a href="tel:{{phone_href}}">{{phone}}</a></p>
+        <div class="draft-note"><strong>Draft:</strong> a secure online referral form will go here once GCLB sets up a HIPAA-compliant form service with a signed BAA.</div>
+        <a class="btn btn-primary" href="#intro">Request a referral packet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head"><h2>Frequently asked questions</h2></div>
+    <div class="faq">
+      <details><summary>Who bills insurance for the kit?</summary><div>Gulf Coast Limb and Brace bills the patient's insurance directly as the supplier. Your office doesn't bill for the supplies.</div></details>
+      <details><summary>Which insurance plans do you accept?</summary><div>Medicare, Mississippi Medicaid and its plans, TRICARE, VA Community Care and most major commercial plans. <a href="/patients/#insurance">See the full list.</a></div></details>
+      <details><summary>How fast is delivery, and where do you deliver?</summary><div>We deliver across South Mississippi, from the Gulf Coast to Hattiesburg. [Placeholder: GCLB's standard turnaround time.]</div></details>
+      <details><summary>How do refills work?</summary><div>Our team checks in with the patient after delivery and monthly. Refills ship only when the wound still needs dressings and the treating provider's documentation supports it. Nothing ships automatically.</div></details>
+      <details><summary>Can you supply a post-op brace with the dressings?</summary><div>Yes. Add a brace to the order and we'll deliver both together: the GulfCoast PostOp Kit + Brace.</div></details>
+      <details><summary>What happens if a patient reports a wound concern?</summary><div>We don't give medical advice. We tell the patient to contact your office and let your office know about the concern.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section-soft" id="intro">
+  <div class="container" style="max-width:760px">
+    <div class="section-head"><h2>Request a referral packet</h2><p>Tell us about your practice and we'll reach out. <strong>Please do not include any patient information in this form.</strong></p></div>
+    <form name="practice-intro" method="POST" data-netlify="true" netlify-honeypot="company-website" action="/contact/thanks/">
+      <input type="hidden" name="form-name" value="practice-intro">
+      <p class="hidden"><label>Leave blank <input name="company-website"></label></p>
+      <div class="grid grid-2">
+        <div class="field"><label for="pi-practice">Practice name</label><input id="pi-practice" name="practice" required></div>
+        <div class="field"><label for="pi-name">Your name</label><input id="pi-name" name="name" required></div>
+        <div class="field"><label for="pi-phone">Phone</label><input id="pi-phone" name="phone" type="tel" required></div>
+        <div class="field"><label for="pi-email">Email</label><input id="pi-email" name="email" type="email" required></div>
+      </div>
+      <div class="field"><label for="pi-specialty">Specialty</label><select id="pi-specialty" name="specialty"><option>Orthopedics</option><option>Podiatry</option><option>Spine / Neurosurgery</option><option>General surgery</option><option>Vascular</option><option>Wound clinic</option><option>Other</option></select></div>
+      <div class="field"><label for="pi-msg">Message (optional)</label><textarea id="pi-msg" name="message" rows="4"></textarea></div>
+      <button class="btn btn-primary" type="submit">Send request</button>
+    </form>
+  </div>
+</section>
