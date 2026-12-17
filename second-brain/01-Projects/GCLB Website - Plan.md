@@ -378,6 +378,8 @@ formotion.com/en-us/locations/formotion-clinic-gulfport-ms. The clinic is 10382 
 
 **Done 2026-12-17:** free consultation, digital scanning + traditional hand casting, independent/local messaging, testimonials section (awaiting real quotes), full prosthetics list.
 
+**Design restyle (2026-12-17):** the whole site now follows ForMotion's *layout*: floating rounded header with a Request Appointment pill, outlined pill labels, DM Serif Text headings over a light Geologica body, a hero with clinic hours table + map card, service accordions, rounded tinted panels, a serif FAQ, and a light rounded footer. GCLB colors, logo and original wording only; no ForMotion text, images or branding.
+
 **Original proposals:**
 1. Expand the Prosthetics/Orthotics pages with detailed item lists, **only for items GCLB provides**.
 2. Add FAQ answers on free consultation, digital scanning, parking/directions, and follow-ups being included.

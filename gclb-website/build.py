@@ -96,7 +96,7 @@ def render(meta, body):
 <link rel="icon" href="/assets/gclb-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus+SC&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&family=Geologica:wght@300;400;500;600&family=Marcellus+SC&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
 <script type="application/ld+json">
 {{"@context":"https://schema.org","@type":"MedicalBusiness","name":"{s['name']}","telephone":"{s['phone']}","faxNumber":"{s['fax']}","email":"{s['email']}","url":"{s['url']}","address":{{"@type":"PostalAddress","streetAddress":"{s['street']}","addressLocality":"Gulfport","addressRegion":"MS","postalCode":"39501","addressCountry":"US"}},"openingHours":"Mo-Fr 09:00-17:00"}}
@@ -119,6 +119,10 @@ def render(meta, body):
   <nav class="nav" id="site-nav" aria-label="Main">
 {nav_html(meta.get('nav'))}
   </nav>
+  <div class="header-actions">
+    <a class="header-cta" href="/contact/#message">Request Appointment</a>
+    <a class="header-call" href="tel:{s['phone_href']}" aria-label="Call {s['phone']}">&#9742;</a>
+  </div>
 </div></header>
 <main id="main">
 {body}
