@@ -26,7 +26,7 @@ GCLB has **no website yet**. The project is now the **main Gulf Coast Limb and B
 ```
 /                           GCLB home: O&P practice, Gulfport MS
 /prosthetics                Lower/upper limb prostheses, sockets, liners, repairs/adjustments
-/orthotics                  Custom AFO, KAFO, spinal (TLSO/LSO), upper-extremity, cranial*, custom foot orthotics
+/orthotics                  Custom AFO, KAFO, spinal (TLSO/LSO), upper-extremity, custom foot orthotics
 /bracing                    Off-the-shelf & post-op braces, CAM boots
 /diabetic-footwear          Diabetic shoes & inserts, compression garments
 /wound-care                 GulfCoast PostOp Kit landing page (layout from §4)
@@ -41,7 +41,7 @@ GCLB has **no website yet**. The project is now the **main Gulf Coast Limb and B
 /privacy  /notice-of-privacy-practices  /accessibility
 /portal                     (phase 2)
 ```
-*Services marked are **assumed** (the user hasn't confirmed the list). Remove anything GCLB doesn't offer, e.g. cranial helmets.
+**Not offered (confirmed 2026-12-17): cranial helmets/remolding orthoses and mastectomy products (breast prostheses, post-mastectomy bras).** Don't mention them anywhere on the site. The four service categories above are kept unless the user says otherwise.
 
 ### Main home page (O&P)
 1. Header: logo · Services menu · Wound Care · Physicians · Patients · About · Contact · **Call 228-864-4512**
@@ -267,7 +267,7 @@ Footer/section dividers can reuse the business card's **green-and-blue swoosh**.
 - [x] Kit name: **GulfCoast PostOp Kit** (decided 2026-12-17). Brace bundle: **GulfCoast PostOp Kit + Brace**. Run a USPTO search before printing labels.
 - [ ] Photos: kit, team, location (or stock photos)
 - [x] Domain: gclimbandbrace.com (owned, email only; no website yet). Wound care at /wound-care
-- [ ] Confirm the list of O&P services (§0 assumes all four categories)
+- [x] O&P services: four categories in §0; **no cranial helmets, no mastectomy**
 - [ ] Where the domain's DNS is hosted (for pointing it at Netlify)
 - [ ] Who receives contact-form and referral submissions
 
