@@ -174,7 +174,8 @@ a.card:hover { box-shadow: var(--shadow); border-color: var(--blue); }
 /* Kit components */
 .kit-items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .kit-item { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; text-align: center; }
-.kit-item .swatch { width: 64px; height: 64px; margin: 0 auto 10px; border-radius: 14px; }
+.kit-item .swatch { width: 64px; height: 64px; margin: 43px auto 53px; border-radius: 14px; }
+.kit-item .kit-photo { width: 150px; height: 150px; object-fit: cover; margin: 0 auto 10px; border-radius: 14px; display: block; }
 .kit-item strong { display: block; color: var(--heading); }
 .kit-item span { font-size: .85rem; color: var(--muted); }
 
