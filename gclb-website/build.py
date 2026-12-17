@@ -205,6 +205,7 @@ def parse(text):
     for k, v in SITE.items():
         body = body.replace("{{" + k + "}}", v)
     body = body.replace("{{waves}}", WAVES_SVG).replace("{{hours_table}}", HOURS_TABLE)
+    body = body.replace("{{box360}}", (SRC / "partials" / "box360.html").read_text())
     return meta, body
 
 

@@ -295,8 +295,11 @@ form input:focus, form select:focus, form textarea:focus { outline: 3px solid rg
 
 /* ---------- 360° kit box (wound care page) ---------- */
 .box3d-wrap { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; }
+.box3d-widget { text-align: center; }
+.box3d-controls { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
 .box3d-controls .btn { cursor: pointer; font: inherit; }
-.box3d-stage { height: 600px; overflow: hidden; perspective: 1200px; display: grid; place-items: center; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; border-radius: var(--radius); background: radial-gradient(ellipse at 50% 85%, #dfe9f0 0%, #f4f8fb 45%, #fff 75%); outline-offset: 4px; }
+.box3d-hint { font-size: .82rem; color: var(--muted); margin: 10px 0 0; }
+.box3d-stage { height: 600px; overflow: hidden; perspective: 1200px; display: grid; place-items: center; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; border-radius: var(--radius); outline-offset: 4px; }
 .box3d-stage.dragging { cursor: grabbing; }
 .box3d { --s: 1; --ty: -24px; position: relative; width: 0; height: 0; transform-style: preserve-3d; transform: translateY(var(--ty)) scale(var(--s)) rotateX(var(--rx)) rotateY(var(--ry)); }
 .box3d.open { --ty: 95px; --s: .78; }
@@ -317,6 +320,7 @@ form input:focus, form select:focus, form textarea:focus { outline: 3px solid rg
 .box3d .f-right-in { transform: rotateY(90deg) translateZ(159px) rotateY(180deg); }
 .box3d .f-left-in { transform: rotateY(-90deg) translateZ(159px) rotateY(180deg); }
 .box3d .f-floor-in { transform: rotateX(-90deg) translateZ(127px) rotateX(180deg); background: radial-gradient(circle at 50% 45%, #18a2e6, #0670b0); }
+.box3d .box3d-shadow { position: absolute; left: 0; top: 0; width: 520px; height: 440px; margin: -220px 0 0 -260px; transform: translateY(129px) rotateX(90deg); background: radial-gradient(ellipse at center, rgba(6,41,66,.38) 0%, rgba(6,41,66,.14) 40%, rgba(6,41,66,0) 68%); pointer-events: none; }
 .box3d .lid { position: absolute; left: 0; top: 0; transform-style: preserve-3d; transform: translateY(-128px) translateZ(-128px) rotateX(var(--lid)); transition: transform .9s cubic-bezier(.3,.7,.3,1); }
 .box3d .f-lid-top { transform: translateZ(128px) rotateX(90deg); }
 .box3d .f-lid-in { transform: translateZ(128px) translateY(1px) rotateX(-90deg); background: linear-gradient(180deg, #0a86c8, #05639e); }
