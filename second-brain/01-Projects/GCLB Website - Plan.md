@@ -25,8 +25,8 @@ GCLB has **no website yet**. The project is now the **main Gulf Coast Limb and B
 ### Full-site sitemap
 ```
 /                           GCLB home: O&P practice, Gulfport MS
-/prosthetics                Lower/upper limb prostheses, sockets, liners, repairs/adjustments
-/orthotics                  Custom AFO, KAFO, **Ottobock C-Brace®** (microprocessor KAFO), **RGOs**, spinal (TLSO/LSO), upper-extremity, custom foot orthotics
+/prosthetics                Lower limb (BK, AK, hip disartic, partial foot, microprocessor knees, elevated vacuum, sport/high-activity); upper limb (myoelectric, body-powered, partial hand/finger); rigid dressings, shrinkers; repairs (confirmed 2026-12-17)
+/orthotics                  Custom AFO, KAFO, **Ottobock C-Brace®** (microprocessor KAFO), **RGOs**, spinal (TLSO/LSO) incl. **scoliosis**, upper-extremity, custom foot orthotics
 /bracing                    Off-the-shelf & post-op braces, CAM boots
 /diabetic-footwear          Diabetic shoes & inserts, compression garments
 /wound-care                 GulfCoast PostOp Kit landing page (layout from §4)
@@ -376,7 +376,9 @@ formotion.com/en-us/locations/formotion-clinic-gulfport-ms. The clinic is 10382 
 - Insurance list on the page. ForMotion's location page has none.
 - Open until 5 PM.
 
-**Proposed site changes (pending the user's answers):**
+**Done 2026-12-17:** free consultation, digital scanning + traditional hand casting, independent/local messaging, testimonials section (awaiting real quotes), full prosthetics list.
+
+**Original proposals:**
 1. Expand the Prosthetics/Orthotics pages with detailed item lists, **only for items GCLB provides**.
 2. Add FAQ answers on free consultation, digital scanning, parking/directions, and follow-ups being included.
 3. Add a non-PHI "Request an appointment" form.
