@@ -8,7 +8,7 @@ tags: [gclb, website, wound-care, marketing]
 # GCLB Post-Op Wound Care Website — Plan
 
 Reference site: StrataHeal (stratasurgicalsupplies.com), a post-op wound care kit program aimed at surgical practices.
-Goal: build a Gulf Coast Limb & Brace (GCLB) site with the same **structure and flow**. All copy, branding and images are GCLB's own. Do not reuse Strata's text, logo, product names or the Vitále®/CellEra brand unless GCLB has its own supply agreement.
+Goal: build a Gulf Coast Limb & Brace (GCLB) site with the same **structure and flow**. All copy, branding and images are GCLB's own. Do not reuse Strata's text or logo. GCLB will stock the same **CellEra Vitále®** products (see §5), so naming Vitále on the site is fine once GCLB has its own CellEra account. Ask CellEra for permission to use their marketing and product images.
 
 ---
 
@@ -80,14 +80,43 @@ GCLB already fits post-op braces. Pitch a **post-op bundle**: brace + wound care
 
 ## 5. Products page
 
-Use only products GCLB actually stocks. Starting point, based on the codes on Strata's page (confirm descriptions against the current HCPCS file):
+**Decided 2026-12-17:** GCLB will carry the same line as StrataHeal, **Vitále® advanced wound care products by CellEra, LLC** (Cincinnati, OH; cellerallc.com / cellera.info).
 
-| Item | HCPCS | Notes |
-|---|---|---|
-| Collagen wound filler, dry/powder | A6010 | per gram |
-| Collagen dressing | A6021 (≤16 sq in) / A6022 (16–48) / A6023 (>48) | primary dressing |
-| Composite dressing w/ adhesive border (silicone border) | A6203 (≤16) / A6204 (16–48) | secondary dressing |
-| Gauze, non-impregnated, w/ adhesive border (island) | A6219 (≤16) / A6220 (16–48) | secondary dressing |
+The item numbers and HCPCS codes below come from CellEra's *2023 Vitále Product Guide* and its product listings. **Before launch, get CellEra's current product guide and check each code with PDAC (DMECS).** Dressing codes are set by **pad** size, not overall size, so one product line can span several codes.
+
+### GulfCoast PostOp Kit components (same categories as StrataHeal)
+
+| Kit role | Vitále product | Item # / size | HCPCS |
+|---|---|---|---|
+| Primary: wound filler | Vitále Collagen Powder (type 1 microfibrillar collagen, 1 g sterile packets) | 22000: 1 gm, box of 10 | A6010 |
+| Primary: collagen sheet | Vitále Collagen Dressings (100% type 1 collagen) | 22011 1×1 · 22022 2×2 · 22044 4×4 | A6021 |
+| | | 22077 7×7 (and the newer 5×10 size) | A6023 |
+| Secondary: silicone border | Vitále Silicone Composite Dressings | 24203 2×3 · 24204 3.5×4 | A6203 |
+| | | 24206 5×6 · 24207 6×7 | A6204 |
+| | | 24209 9×9 | A6205 |
+| Secondary: silicone cover | Vitále Silicone Cover Dressings | 24704 3.5×4 / 24707 6×7 | A6203 / A6204 |
+| Secondary: adhesive island | Vitále Cover Dressings | 24502 2×2 · 24504 4×4 · 24506 6×6 | A6219 |
+| | | 24544 4×14 | A6220 |
+| Secondary: **post-op incision** | Vitále Composite Post-Op Dressings (long strips for incisions; good for TKA/spine) | 24106 4×6 | A6203 |
+| | | 24110 4×10 · 24114 4×14 | A6204 |
+
+### Other Vitále lines GCLB could add later (chronic wounds)
+- Foam
+- Silicone foam
+- Super-absorbent
+- Calcium alginate / silver alginate (STRONG)
+- Gelling fiber
+- Hydroconductive
+- Hydrocolloid
+- Hydrogel
+- Skin tear dressings
+- Skin protectant wipes
+
+### Notes for the website
+- On /products, show product name, sizes, item # and HCPCS code. **Leave prices off.**
+- Link to CellEra's instructions for use (IFUs), or host copies with permission. The collagen powder IFU lists **bovine collagen sensitivity** as a contraindication, so put that on the patient page and the order form ("allergy to bovine collagen? Y/N").
+- The patient how-to videos (feature #2) should follow the IFU steps: cleanse → apply collagen powder or sheet → cover with a composite or cover dressing.
+- Ask CellEra for a **distributor/supplier agreement**, current pricing, product images and spec sheets.
 
 **Write the kit description as "contents are selected per wound by the ordering physician."** Do not promise a fixed 30-day supply. The Surgical Dressings LCD limits change frequency and quantities, and it doesn't allow automatic refills.
 
@@ -166,7 +195,7 @@ Footer/section dividers can reuse the business card's **green-and-blue swoosh**.
 - [ ] Short bio / photo of Alberto (CPO credentials, years of experience) for /about
 - [ ] NPI, accreditation body and status, licensed states
 - [ ] Payers in network (Medicare, Medicaid MS/AL/LA, commercial)
-- [ ] Wound care products actually stocked + manufacturer/supply agreement
+- [x] Wound care products: CellEra Vitále® line (see §5). *Still need: CellEra account/agreement + current product guide.*
 - [x] Kit name: **GulfCoast PostOp Kit** (decided 2026-12-17). Brace bundle: **GulfCoast PostOp Kit + Brace**. Run a USPTO search before printing labels.
 - [ ] Photos: kit, team, location (or stock photos)
 - [ ] Domain: existing GCLB site, or a new subdomain like `woundcare.<gclb-domain>`
