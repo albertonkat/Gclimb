@@ -22,7 +22,7 @@
       <iframe class="map-frame" title="Map to Gulf Coast Limb and Brace" loading="lazy" src="https://maps.google.com/maps?q=4420%2015th%20St%2C%20Gulfport%2C%20MS%2039501&z=15&output=embed"></iframe>
     </div>
     <div>
-      <h2>Send a message</h2>
+      <h2 id="message">Send a message or book a free consultation</h2>
       <p class="form-note"><strong>Please do not include medical or insurance details in this form.</strong> For questions about your care, call us.</p>
       <form name="contact" method="POST" data-netlify="true" netlify-honeypot="company-website" action="/contact/thanks/">
         <input type="hidden" name="form-name" value="contact">
@@ -30,7 +30,7 @@
         <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" required></div>
         <div class="field"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel"></div>
         <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" required></div>
-        <div class="field"><label for="c-topic">I am a…</label><select id="c-topic" name="topic"><option>Patient or caregiver</option><option>Physician / practice</option><option>Other</option></select></div>
+        <div class="field"><label for="c-topic">I am a…</label><select id="c-topic" name="topic"><option>Request a free consultation</option><option>Patient or caregiver</option><option>Physician / practice</option><option>Other</option></select></div>
         <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="5" required></textarea></div>
         <button class="btn btn-primary" type="submit">Send message</button>
       </form>

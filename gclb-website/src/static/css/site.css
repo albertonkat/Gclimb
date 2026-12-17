@@ -239,3 +239,10 @@ form input:focus, form select:focus, form textarea:focus { outline: 3px solid rg
   .brand img { width: 46px; height: 46px; }
   section { padding: 52px 0; }
 }
+
+/* Testimonials */
+.testimonial { margin: 0; }
+.testimonial blockquote { margin: 0 0 16px; font-size: 1.05rem; font-style: italic; color: var(--ink); position: relative; padding-top: 22px; }
+.testimonial blockquote::before { content: "\201C"; position: absolute; top: -18px; left: -4px; font-family: var(--serif); font-size: 4rem; color: var(--green-light); line-height: 1; }
+.testimonial figcaption { font-weight: 700; color: var(--navy); }
+.testimonial figcaption span { font-weight: 500; color: var(--muted); font-size: .9rem; }
