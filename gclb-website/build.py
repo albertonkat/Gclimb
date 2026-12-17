@@ -29,7 +29,7 @@ SITE = {
     "email": "info@gclimbandbrace.com",
     "street": "4420 15th St",
     "city": "Gulfport, MS 39501",
-    "hours": "Monday–Friday, 9 AM–5 PM",
+    "hours": "Mon–Thu 9–11:30 AM & 1–5 PM · Fri 9–11:30 AM (afternoons by appointment)",
     "url": "https://gclimbandbrace.com",
 }
 
@@ -53,6 +53,19 @@ NAV = [
     ("about", "/about/", "About", None),
     ("contact", "/contact/", "Contact", None),
 ]
+
+HOURS_ROWS = [
+    ("Monday", "9:00am–11:30am · 1:00pm–5:00pm"),
+    ("Tuesday", "9:00am–11:30am · 1:00pm–5:00pm"),
+    ("Wednesday", "9:00am–11:30am · 1:00pm–5:00pm"),
+    ("Thursday", "9:00am–11:30am · 1:00pm–5:00pm"),
+    ("Friday", "9:00am–11:30am walk-ins<br>11:30am–5:00pm by appointment only"),
+    ("Saturday", "Closed"),
+    ("Sunday", "Closed"),
+]
+HOURS_TABLE = "<table>" + "".join(
+    f"<tr><td>{d}</td><td>{h}</td></tr>" for d, h in HOURS_ROWS
+) + "</table>\n<p class=\"form-note\">Closed for lunch 11:30am–1:00pm, Monday–Thursday.</p>"
 
 WAVES_SVG = """<svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
   <path d="M0,40 C240,80 480,0 720,30 C960,60 1200,10 1440,40 L1440,90 L0,90 Z" fill="#0280b3" opacity=".35"/>
@@ -99,7 +112,7 @@ def render(meta, body):
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&family=Geologica:wght@300;400;500;600&family=Marcellus+SC&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
 <script type="application/ld+json">
-{{"@context":"https://schema.org","@type":"MedicalBusiness","name":"{s['name']}","telephone":"{s['phone']}","faxNumber":"{s['fax']}","email":"{s['email']}","url":"{s['url']}","address":{{"@type":"PostalAddress","streetAddress":"{s['street']}","addressLocality":"Gulfport","addressRegion":"MS","postalCode":"39501","addressCountry":"US"}},"openingHours":"Mo-Fr 09:00-17:00"}}
+{{"@context":"https://schema.org","@type":"MedicalBusiness","name":"{s['name']}","telephone":"{s['phone']}","faxNumber":"{s['fax']}","email":"{s['email']}","url":"{s['url']}","address":{{"@type":"PostalAddress","streetAddress":"{s['street']}","addressLocality":"Gulfport","addressRegion":"MS","postalCode":"39501","addressCountry":"US"}},"openingHours":["Mo-Th 09:00-11:30","Mo-Th 13:00-17:00","Fr 09:00-11:30"]}}
 </script>
 </head>
 <body>
@@ -135,7 +148,7 @@ def render(meta, body):
       <img src="/assets/gclb-icon.png" alt="{s['name']} logo">
       <p><strong style="color:#fff">{s['name']}</strong><br>{s['street']}<br>{s['city']}</p>
       <p>Office <a href="tel:{s['phone_href']}">{s['phone']}</a><br>Fax {s['fax']}<br><a href="mailto:{s['email']}">{s['email']}</a></p>
-      <p>{s['hours']}</p>
+      <p><strong style="color:var(--heading)">Hours</strong><br>Mon–Thu: 9–11:30 AM, 1–5 PM<br>Fri: 9–11:30 AM<br>Fri 11:30 AM–5 PM: by appointment<br>Sat–Sun: Closed</p>
     </div>
     <div>
       <h4>Services</h4>
@@ -188,7 +201,7 @@ def parse(text):
     body = re.sub(r"^(\s*<!--\s*\w+:.*?-->\s*\n)+", "", text)
     for k, v in SITE.items():
         body = body.replace("{{" + k + "}}", v)
-    body = body.replace("{{waves}}", WAVES_SVG)
+    body = body.replace("{{waves}}", WAVES_SVG).replace("{{hours_table}}", HOURS_TABLE)
     return meta, body
 
 

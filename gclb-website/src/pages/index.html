@@ -22,15 +22,7 @@
         </div>
         <div class="hours">
           <h2>Our Clinic Hours</h2>
-          <table>
-            <tr><td>Monday</td><td>9:00am–5:00pm</td></tr>
-            <tr><td>Tuesday</td><td>9:00am–5:00pm</td></tr>
-            <tr><td>Wednesday</td><td>9:00am–5:00pm</td></tr>
-            <tr><td>Thursday</td><td>9:00am–5:00pm</td></tr>
-            <tr><td>Friday</td><td>9:00am–5:00pm</td></tr>
-            <tr><td>Saturday</td><td>Closed</td></tr>
-            <tr><td>Sunday</td><td>Closed</td></tr>
-          </table>
+          {{hours_table}}
         </div>
         <div class="btn-row">
           <a class="btn btn-primary" href="/contact/#message">Book a Free Consultation →</a>
@@ -220,7 +212,7 @@
   <div class="container">
     <div>
       <h2>Book Your Free Consultation</h2>
-      <p>{{hours}} · {{street}}, {{city}}</p>
+      <p>Mon–Thu 9–11:30 AM &amp; 1–5 PM · Fri 9–11:30 AM · {{street}}, {{city}}</p>
     </div>
     <div class="btn-row">
       <a class="btn btn-light" href="tel:{{phone_href}}">Call {{phone}}</a>

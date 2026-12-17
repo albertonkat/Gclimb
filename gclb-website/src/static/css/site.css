@@ -110,9 +110,11 @@ p { margin: 0 0 1em; }
 .contact-line a, .contact-line .num { color: var(--blue); font-weight: 600; text-decoration: none; }
 .hours { border-top: 1px solid var(--line); padding-top: 18px; }
 .hours h2 { font-size: 1.5rem; }
-.hours table { width: 100%; max-width: 380px; }
+.hours table { width: 100%; max-width: 520px; }
 .hours td { border: 0; padding: 5px 0; font-size: .95rem; }
-.hours td:first-child { font-weight: 600; width: 45%; color: var(--heading); }
+.hours td:first-child { font-weight: 600; width: 120px; color: var(--heading); }
+.hours td:last-child { white-space: nowrap; }
+@media (max-width: 760px) { .hours td:last-child { white-space: normal; } }
 
 /* Map card */
 .map-card { position: relative; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); min-height: 460px; background: var(--tint-blue); }

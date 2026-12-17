@@ -1,5 +1,5 @@
 <!-- title: Contact Us | Gulf Coast Limb and Brace, Gulfport MS -->
-<!-- description: Visit Gulf Coast Limb and Brace at 4420 15th St, Gulfport, MS 39501. Call 228-864-4512. Open Monday–Friday, 9 AM–5 PM. -->
+<!-- description: Visit Gulf Coast Limb and Brace at 4420 15th St, Gulfport, MS 39501. Call 228-864-4512. Open Monday–Thursday 9–11:30 AM and 1–5 PM, Friday 9–11:30 AM. -->
 <!-- nav: contact -->
 
 <section class="hero small">
@@ -7,7 +7,7 @@
     <div class="breadcrumb"><a href="/">Home</a> › Contact</div>
     <span class="eyebrow">Contact</span>
     <h1>Visit or call us</h1>
-    <p class="lead">{{street}}, {{city}} · {{hours}}</p>
+    <p class="lead">{{street}}, {{city}}</p>
   </div></div>
   {{waves}}
 </section>
@@ -18,7 +18,7 @@
       <h2>Get in touch</h2>
       <p><strong>Office:</strong> <a href="tel:{{phone_href}}">{{phone}}</a><br><strong>Fax:</strong> {{fax}}<br><strong>Email:</strong> <a href="mailto:{{email}}">{{email}}</a></p>
       <p><strong>Address:</strong><br>{{street}}<br>{{city}}</p>
-      <p><strong>Hours:</strong><br>{{hours}}<br>Closed weekends and major holidays</p>
+      <div class="hours" style="margin-bottom:20px"><h2>Clinic Hours</h2>{{hours_table}}<p class="form-note">Also closed on major holidays.</p></div>
       <iframe class="map-frame" title="Map to Gulf Coast Limb and Brace" loading="lazy" src="https://maps.google.com/maps?q=4420%2015th%20St%2C%20Gulfport%2C%20MS%2039501&z=15&output=embed"></iframe>
     </div>
     <div>
