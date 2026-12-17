@@ -40,6 +40,7 @@ NAV = [
         ("/orthotics/", "Custom Orthotics"),
         ("/bracing/", "Bracing"),
         ("/diabetic-footwear/", "Diabetic Footwear & Compression"),
+        ("/activarmor/", "ActivArmor™ 3D-Printed Casts"),
     ]),
     ("wound-care", "/wound-care/", "Post-Op Wound Care", [
         ("/wound-care/", "GulfCoast PostOp Kit"),
@@ -158,6 +159,7 @@ def render(meta, body):
         <li><a href="/orthotics/">Custom Orthotics</a></li>
         <li><a href="/bracing/">Bracing</a></li>
         <li><a href="/diabetic-footwear/">Diabetic Footwear &amp; Compression</a></li>
+        <li><a href="/activarmor/">ActivArmor™ 3D-Printed Casts</a></li>
         <li><a href="/wound-care/">Post-Op Wound Care</a></li>
       </ul>
     </div>
