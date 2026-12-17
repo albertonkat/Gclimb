@@ -63,7 +63,7 @@ Why:
 | 3 | "Post-Op Care is Fragmented—and Costing You" (4 problem cards) | Keep 3 cards about patients and staff: inconsistent supplies · patients buying their own · staff time spent sourcing supplies. **Remove** the "missed reimbursement" card. |
 | 4 | "The Right Care, Every Step of Recovery" (benefit list) | Benefit list in GCLB's words: right dressing from day one, home delivery, monthly follow-up, chronic wound support between visits. |
 | 5 | Product strip with HCPCS codes | Kit components with plain-English names. Put the codes on /products, not the hero. |
-| 6 | "Meet the Strata HealKit" | **"Meet the GCLB Post-Op Kit"** (pick a name, e.g. *GCLB HealPack*). Patient-specific, instructions included, lot tracking. |
+| 6 | "Meet the Strata HealKit" | **"Meet the GulfCoast PostOp Kit"**. Patient-specific, instructions included, lot tracking. |
 | 7 | 3-step "How it works" | 1) Practice sends order + wound notes → 2) GCLB verifies insurance and documentation, then delivers → 3) GCLB checks in monthly and refills only when needed. |
 | 8 | "Built for Outcomes—and Operations" (2 columns) | Left column: clinical benefits. Right column: practice convenience (no inventory, no extra ordering work). **Remove** "revenue tied directly to surgical volume." |
 | 9 | "Unlock Revenue Without Adding Work" | Replace with **"Why GCLB"**: local Gulf Coast team, ABC/BOC accredited (fill in), in-network payers, same-week delivery, one supplier for braces *and* dressings. |
@@ -167,7 +167,7 @@ Footer/section dividers can reuse the business card's **green-and-blue swoosh**.
 - [ ] NPI, accreditation body and status, licensed states
 - [ ] Payers in network (Medicare, Medicaid MS/AL/LA, commercial)
 - [ ] Wound care products actually stocked + manufacturer/supply agreement
-- [ ] Kit name
+- [x] Kit name: **GulfCoast PostOp Kit** (decided 2026-12-17). Brace bundle: **GulfCoast PostOp Kit + Brace**. Run a USPTO search before printing labels.
 - [ ] Photos: kit, team, location (or stock photos)
 - [ ] Domain: existing GCLB site, or a new subdomain like `woundcare.<gclb-domain>`
 - [ ] Who receives contact-form and referral submissions
