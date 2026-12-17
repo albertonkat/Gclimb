@@ -234,7 +234,7 @@ The item numbers and HCPCS codes below come from CellEra's *2023 Vitále Product
 ### Received 2026-12-17 (from business card + logo files)
 
 **Business:** Gulf Coast Limb and Brace
-**Address:** 3506 Washington Ave, Suite D, Gulfport, MS 39507 *(updated 2026-12-17; the business card still shows the old 4420 15th St address)*
+**Address:** 3506 Washington Ave, Suite D, Gulfport, MS 39507 *(current. The business-card image provided was an old design from the previous 4420 15th St location; its address and cableone.net email are outdated. The logo is unchanged.)*
 **Office:** 228-864-4512 · **Fax:** 228-864-5339 · **Email:** gclimb@cableone.net
 **Team:**
 - Alberto Alvarez, Certified Orthotist/Prosthetist
