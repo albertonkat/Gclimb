@@ -271,7 +271,7 @@ Footer/section dividers can reuse the business card's **green-and-blue swoosh**.
 
 - [x] Logo files, brand colors, fonts *(horizontal + transparent versions still wanted)*
 - [x] Official name, address, phone, fax, email
-- [x] Hours (updated): **Mon–Thu 9–11:30 AM & 1–5 PM** (closed for lunch 11:30–1) · **Fri 9–11:30 AM walk-ins, 11:30 AM–5 PM by appointment only** · Sat–Sun closed
+- [x] Hours (updated): **Mon–Thu 9–11:30 AM & 1–5 PM** (closed for lunch 11:30–1) · **Fri 9–11:30 AM** (Friday afternoon appointments are not shown on the website) · Sat–Sun closed
 - [x] Service area: South Mississippi, Gulf Coast to Hattiesburg, LA line to AL line (10 counties, §0)
 - [x] Email for website: info@gclimbandbrace.com (see §0; optional referrals@ shared mailbox)
 - [ ] Short bio / photo of Alberto (CPO credentials, years of experience) for /about

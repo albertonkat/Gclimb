@@ -29,7 +29,7 @@ SITE = {
     "email": "info@gclimbandbrace.com",
     "street": "3506 Washington Ave, Suite D",
     "city": "Gulfport, MS 39507",
-    "hours": "Mon–Thu 9–11:30 AM & 1–5 PM · Fri 9–11:30 AM (afternoons by appointment)",
+    "hours": "Mon–Thu 9–11:30 AM & 1–5 PM · Fri 9–11:30 AM",
     "url": "https://gclimbandbrace.com",
 }
 
@@ -59,7 +59,7 @@ HOURS_ROWS = [
     ("Tuesday", "9:00am–11:30am · 1:00pm–5:00pm"),
     ("Wednesday", "9:00am–11:30am · 1:00pm–5:00pm"),
     ("Thursday", "9:00am–11:30am · 1:00pm–5:00pm"),
-    ("Friday", "9:00am–11:30am walk-ins<br>11:30am–5:00pm by appointment only"),
+    ("Friday", "9:00am–11:30am"),
     ("Saturday", "Closed"),
     ("Sunday", "Closed"),
 ]
@@ -148,7 +148,7 @@ def render(meta, body):
       <img src="/assets/gclb-icon.png" alt="{s['name']} logo">
       <p><strong style="color:#fff">{s['name']}</strong><br>{s['street']}<br>{s['city']}</p>
       <p>Office <a href="tel:{s['phone_href']}">{s['phone']}</a><br>Fax {s['fax']}<br><a href="mailto:{s['email']}">{s['email']}</a></p>
-      <p><strong style="color:var(--heading)">Hours</strong><br>Mon–Thu: 9–11:30 AM, 1–5 PM<br>Fri: 9–11:30 AM<br>Fri 11:30 AM–5 PM: by appointment<br>Sat–Sun: Closed</p>
+      <p><strong style="color:var(--heading)">Hours</strong><br>Mon–Thu: 9–11:30 AM, 1–5 PM<br>Fri: 9–11:30 AM<br>Sat–Sun: Closed</p>
     </div>
     <div>
       <h4>Services</h4>
