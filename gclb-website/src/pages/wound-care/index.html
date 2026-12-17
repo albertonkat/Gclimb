@@ -66,6 +66,74 @@
   </div>
 </section>
 
+<section id="box-360" style="padding-top:0">
+  <div class="container box3d-wrap">
+    <div>
+      <span class="eyebrow">360° view</span>
+      <h2>Take a look around the box</h2>
+      <p class="lead">Drag to spin the GulfCoast PostOp Kit box, then open it to see what's inside: the instructions on the lid, a QR code for how-to videos, and the Vitále dressings your surgeon ordered.</p>
+      <div class="btn-row box3d-controls">
+        <button type="button" class="btn btn-primary" data-box3d="open" aria-pressed="false">Open the box</button>
+        <button type="button" class="btn btn-light" data-box3d="spin" aria-pressed="true">Pause spin</button>
+      </div>
+      <p class="form-note">Box shown at 10″ × 8″ × 8″. Contents vary with each order. Drag, swipe or use the arrow keys to rotate.</p>
+    </div>
+    <div class="box3d-stage" tabindex="0" role="img" aria-label="Interactive 3D view of the navy GulfCoast PostOp Kit box with the Gulf Coast Limb and Brace logo. When opened, the lid shows three instruction steps and a QR code, and the box holds Vitále collagen powder, collagen dressings, silicone border dressings and island dressings.">
+      <div class="box3d" style="--rx:-22deg;--ry:-35deg;--lid:0deg">
+        <!-- body: outside -->
+        <div class="f f-wall f-front"><div class="art-logo"><img src="/assets/gclb-icon.png" alt=""><div class="art-word"><span class="g">GULF</span> <span class="c">COAST</span></div><div class="art-tag">LIMB AND BRACE</div></div><svg class="swoosh" viewBox="0 0 320 70" preserveAspectRatio="none"><path d="M0 40 C80 10 170 70 320 22 L320 70 L0 70Z" fill="#0280B3"/><path d="M0 46 C90 18 180 66 320 30 L320 38 C180 74 90 28 0 56Z" fill="#5CC21E"/></svg></div>
+        <div class="f f-wall f-back"><div class="art-back"><img src="/assets/gclb-icon.png" alt=""><strong>www.gclimbandbrace.com</strong><span>228-864-4512 · Gulfport, MS</span></div></div>
+        <div class="f f-side f-right"><div class="art-side"><span>Your Partner in</span><b>Mobility &amp; Support</b></div><svg class="swoosh" viewBox="0 0 256 70" preserveAspectRatio="none"><path d="M0 34 C70 64 150 8 256 30 L256 70 L0 70Z" fill="#0280B3"/><path d="M0 42 C70 70 150 18 256 38 L256 46 C150 26 70 78 0 50Z" fill="#5CC21E"/></svg></div>
+        <div class="f f-side f-left"><div class="art-side"><span>Your Partner in</span><b>Mobility &amp; Support</b></div><svg class="swoosh" viewBox="0 0 256 70" preserveAspectRatio="none"><path d="M0 34 C70 64 150 8 256 30 L256 70 L0 70Z" fill="#0280B3"/><path d="M0 42 C70 70 150 18 256 38 L256 46 C150 26 70 78 0 50Z" fill="#5CC21E"/></svg></div>
+        <div class="f f-floor f-bottom"><div class="art-bottom">GulfCoast PostOp Kit</div></div>
+        <!-- body: inside -->
+        <div class="f f-wall f-in f-front-in"></div>
+        <div class="f f-wall f-in f-back-in"></div>
+        <div class="f f-side f-in f-right-in"></div>
+        <div class="f f-side f-in f-left-in"></div>
+        <div class="f f-floor f-in f-floor-in"><div class="art-thanks">Thank You!</div></div>
+        <!-- contents -->
+        <img class="prod p1" src="/img/kit3d/powder.webp" alt="">
+        <img class="prod p2" src="/img/kit3d/collagen.webp" alt="">
+        <img class="prod p3" src="/img/kit3d/silicone.webp" alt="">
+        <img class="prod p4" src="/img/kit3d/island.webp" alt="">
+        <!-- lid, hinged at the back top edge -->
+        <div class="lid">
+          <div class="f f-floor f-lid-top"><div class="art-logo art-logo-lid"><img src="/assets/gclb-icon.png" alt=""><div class="art-word"><span class="g">GULF</span> <span class="c">COAST</span></div><div class="art-tag">LIMB AND BRACE</div></div></div>
+          <div class="f f-floor f-lid-in"><div class="art-steps">
+            <div class="steps-head"><img src="/assets/gclb-icon.png" alt=""><span><span class="g">GULF</span> <span class="c">COAST</span></span></div>
+            <ol><li>Review product instructions provided</li><li>Apply the collagen dressing or powder</li><li>Apply the cover dressing</li></ol>
+            <div class="steps-qr"><img src="/img/kit3d/qr.png" alt=""><span>Scan for videos<br>&amp; help</span></div>
+          </div></div>
+          <div class="f f-lip f-lip-out"></div>
+          <div class="f f-lip f-lip-in"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var stage=document.querySelector('.box3d-stage'); if(!stage) return;
+  var box=stage.querySelector('.box3d'), openBtn=document.querySelector('[data-box3d="open"]'), spinBtn=document.querySelector('[data-box3d="spin"]');
+  var rx=-22, ry=-35, spinning=!window.matchMedia('(prefers-reduced-motion: reduce)').matches, dragging=false, lx=0, ly=0;
+  function apply(){ box.style.setProperty('--rx',rx+'deg'); box.style.setProperty('--ry',ry+'deg'); }
+  function setSpin(on){ spinning=on; spinBtn.textContent=on?'Pause spin':'Spin'; spinBtn.setAttribute('aria-pressed',on); }
+  setSpin(spinning);
+  (function loop(){ if(spinning&&!dragging){ ry-=0.3; apply(); } requestAnimationFrame(loop); })();
+  stage.addEventListener('pointerdown',function(e){ dragging=true; lx=e.clientX; ly=e.clientY; stage.setPointerCapture(e.pointerId); stage.classList.add('dragging'); setSpin(false); });
+  stage.addEventListener('pointermove',function(e){ if(!dragging) return; ry+=(e.clientX-lx)*0.5; rx=Math.max(-75,Math.min(15,rx-(e.clientY-ly)*0.35)); lx=e.clientX; ly=e.clientY; apply(); });
+  ['pointerup','pointercancel'].forEach(function(t){ stage.addEventListener(t,function(){ dragging=false; stage.classList.remove('dragging'); }); });
+  stage.addEventListener('keydown',function(e){ var k={ArrowLeft:[0,-10],ArrowRight:[0,10],ArrowUp:[5,0],ArrowDown:[-5,0]}[e.key]; if(!k) return; e.preventDefault(); setSpin(false); rx=Math.max(-75,Math.min(15,rx+k[0])); ry+=k[1]; apply(); });
+  spinBtn.addEventListener('click',function(){ setSpin(!spinning); });
+  openBtn.addEventListener('click',function(){
+    var open=!box.classList.contains('open'); box.classList.toggle('open',open);
+    box.style.setProperty('--lid',open?'118deg':'0deg'); openBtn.textContent=open?'Close the box':'Open the box'; openBtn.setAttribute('aria-pressed',open);
+    if(open){ setSpin(false); box.classList.add('easing'); rx=-52; ry=Math.round(ry/360)*360-20; apply(); setTimeout(function(){ box.classList.remove('easing'); },900); }
+  });
+})();
+</script>
+
 <section class="section-soft">
   <div class="container">
     <div class="section-head"><span class="eyebrow">How it works</span><h2>Three steps, no added work for your office</h2></div>
