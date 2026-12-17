@@ -1,0 +1,153 @@
+---
+type: project
+status: planning
+created: 2026-12-17
+tags: [gclb, website, wound-care, marketing]
+---
+
+# GCLB Post-Op Wound Care Website — Plan
+
+Reference site: StrataHeal (stratasurgicalsupplies.com), a post-op wound care kit program aimed at surgical practices.
+Goal: build a Gulf Coast Limb & Brace (GCLB) site with the same **structure and flow**. All copy, branding and images are GCLB's own. Do not reuse Strata's text, logo, product names or the Vitále®/CellEra brand unless GCLB has its own supply agreement.
+
+---
+
+## 1. The key change from Strata's model
+
+Strata's pitch is "**your practice** bills the A-codes under **your** PTAN and earns revenue per surgical case." GCLB should **not** copy that pitch.
+
+| | Strata's model | GCLB model |
+|---|---|---|
+| Who bills Medicare/payers | The referring practice | **GCLB**, under its own DMEPOS supplier number |
+| What the surgeon gets | New revenue stream | Better patient outcomes, zero workload, one trusted supplier |
+| Sales message | "Unlock revenue" | "We take post-op supplies off your plate" |
+
+Why:
+- GCLB is already an accredited DMEPOS supplier. Billing the dressings itself is the normal, defensible setup.
+- If GCLB offers referring physicians money, free staff or free services tied to referrals, that raises **Anti-Kickback Statute** risk. Never promise revenue to referral sources.
+- **Drop these Strata phrases entirely:** "revenue tied to surgical volume," "measure revenue per surgical case," "no-risk pilot," and "capture revenue."
+
+**Before launch:** have healthcare counsel review the final copy, especially the "For Practices" page.
+
+---
+
+## 2. Audiences
+
+1. **Primary: referring surgeons and their staff** (ortho, podiatry, vascular, general surgery, wound clinics). They want an easy order, no inventory, documentation help and happy patients.
+2. **Secondary: patients and caregivers.** They want to know what's coming, how to use it, who to call and what insurance covers.
+3. **Tertiary: payers and case managers.** They want credentials, accreditation and contact information.
+
+---
+
+## 3. Sitemap
+
+```
+/                     Home (main landing page; mirrors Strata's single-page flow)
+/for-practices        How referring works, documentation requirements, order form
+/for-patients         What's in your kit, how-to videos/PDFs, insurance, reorders
+/products             Kit contents + individual dressings (with HCPCS for reference)
+/orthotics-prosthetics  Link to GCLB's core O&P services (cross-sell)
+/about                GCLB story, locations, credentials/accreditation
+/contact              Phone, fax, address, hours, secure referral options
+/privacy  /notice-of-privacy-practices  /accessibility   (required footer pages)
+```
+
+---
+
+## 4. Home page, section by section (follows Strata's order)
+
+| # | Strata section | GCLB version |
+|---|---|---|
+| 1 | Top bar: phone, email, "Login to Portal" | Phone, fax, "Send a Referral" button. Add a portal later if needed. |
+| 2 | Hero: "Better Healing Starts After Surgery" + 4 checkmarks | GCLB's own headline, e.g. *"Post-op wound care, delivered to your patient's door."* Checkmarks: physician-ordered · delivered locally along the Gulf Coast · insurance billed by GCLB · local support team. Kit photo on the right. |
+| 3 | "Post-Op Care is Fragmented—and Costing You" (4 problem cards) | Keep 3 cards about patients and staff: inconsistent supplies · patients buying their own · staff time spent sourcing supplies. **Remove** the "missed reimbursement" card. |
+| 4 | "The Right Care, Every Step of Recovery" (benefit list) | Benefit list in GCLB's words: right dressing from day one, home delivery, monthly follow-up, chronic wound support between visits. |
+| 5 | Product strip with HCPCS codes | Kit components with plain-English names. Put the codes on /products, not the hero. |
+| 6 | "Meet the Strata HealKit" | **"Meet the GCLB Post-Op Kit"** (pick a name, e.g. *GCLB HealPack*). Patient-specific, instructions included, lot tracking. |
+| 7 | 3-step "How it works" | 1) Practice sends order + wound notes → 2) GCLB verifies insurance and documentation, then delivers → 3) GCLB checks in monthly and refills only when needed. |
+| 8 | "Built for Outcomes—and Operations" (2 columns) | Left column: clinical benefits. Right column: practice convenience (no inventory, no extra ordering work). **Remove** "revenue tied directly to surgical volume." |
+| 9 | "Unlock Revenue Without Adding Work" | Replace with **"Why GCLB"**: local Gulf Coast team, ABC/BOC accredited (fill in), in-network payers, same-week delivery, one supplier for braces *and* dressings. |
+| 10 | "Start With a No-Risk Pilot" | **"Getting started"**: a short intro call, then a referral packet and documentation checklist. |
+| 11 | "Built for Compliance. Ready for Audit." | Keep the idea: Medicare-compliant documentation, proof of delivery, lot tracking, refills only on documented need. |
+| 12 | FAQ | See §6. |
+| 13 | Contact / referral form | See §7 (HIPAA). |
+| 14 | Closing CTA + footer | GCLB address, phone, fax, NPI and accreditation, privacy links. |
+
+### Differentiator Strata doesn't have
+GCLB already fits post-op braces. Pitch a **post-op bundle**: brace + wound care kit, one delivery, one supplier (e.g. post-op knee brace with incision dressings, or CAM boot with foot/ankle dressings). Promote it on the home page and /for-practices.
+
+---
+
+## 5. Products page
+
+Use only products GCLB actually stocks. Starting point, based on the codes on Strata's page (confirm descriptions against the current HCPCS file):
+
+| Item | HCPCS | Notes |
+|---|---|---|
+| Collagen wound filler, dry/powder | A6010 | per gram |
+| Collagen dressing | A6021 (≤16 sq in) / A6022 (16–48) / A6023 (>48) | primary dressing |
+| Composite dressing w/ adhesive border (silicone border) | A6203 (≤16) / A6204 (16–48) | secondary dressing |
+| Gauze, non-impregnated, w/ adhesive border (island) | A6219 (≤16) / A6220 (16–48) | secondary dressing |
+
+**Write the kit description as "contents are selected per wound by the ordering physician."** Do not promise a fixed 30-day supply. The Surgical Dressings LCD limits change frequency and quantities, and it doesn't allow automatic refills.
+
+---
+
+## 6. FAQ (draft questions)
+
+**For practices**
+- What documentation do you need with an order? (wound type, location, size, drainage, debrided/surgical, dressing and change frequency)
+- Who bills insurance? → GCLB.
+- Which payers do you accept?
+- How fast is delivery, and what area do you cover?
+- How do refills work? → monthly check-in; refills only when the wound still needs them.
+- Can you supply a post-op brace and dressings together?
+
+**For patients**
+- What will I receive, and how do I use it? (link to how-to PDFs/videos)
+- What will I owe? (deductible/coinsurance language)
+- Who do I call with questions or a problem with my wound? → *Call your surgeon for wound concerns; call GCLB for supply questions.*
+- How do I request more supplies?
+
+---
+
+## 7. Forms and HIPAA
+
+- **Public contact form:** collect practice name, contact name, phone, email and message. **No patient information.**
+- **Referrals with PHI:** use secure fax, or a HIPAA-compliant form service with a signed BAA (e.g. Jotform HIPAA, Formstack HIPAA, or the EHR's referral portal). Don't send PHI through a plain website form or regular email.
+- Put the Notice of Privacy Practices in the footer.
+
+---
+
+## 8. Information needed from GCLB
+
+- [ ] Logo files, brand colors, fonts (or approval to create them)
+- [ ] Official name, address(es), phone, fax, hours, service area (counties/cities)
+- [ ] NPI, accreditation body and status, licensed states
+- [ ] Payers in network (Medicare, Medicaid MS/AL/LA, commercial)
+- [ ] Wound care products actually stocked + manufacturer/supply agreement
+- [ ] Kit name
+- [ ] Photos: kit, team, location (or stock photos)
+- [ ] Domain: existing GCLB site, or a new subdomain like `woundcare.<gclb-domain>`
+- [ ] Who receives contact-form and referral submissions
+
+---
+
+## 9. How to build it (options)
+
+1. **Static site on Netlify (recommended).** Hand-built HTML/CSS following the layout above. Fast, cheap, easy to edit; a Netlify connector is already available.
+2. **WeInc "Copy Any Design".** Copies the reference site's layout and fills in GCLB's own text. Quickest draft, but check the result for any leftover Strata wording.
+3. **Add a page to GCLB's existing website**, if there is one, so all SEO stays on one domain.
+
+---
+
+## 10. Next steps
+
+1. Fill in §8.
+2. Decide the kit name and build option (§9).
+3. Write the final copy for Home, For Practices and For Patients.
+4. Build a draft and review it.
+5. Compliance review of the copy (AKS, Medicare LCD, HIPAA).
+6. Launch, then send the referral packet to target surgeons.
+
+Related: [[gclimb - Healthcare IoT Hub]] · [[Projects MOC]]
