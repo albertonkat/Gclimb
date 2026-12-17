@@ -9,7 +9,10 @@ import { SITE_KNOWLEDGE } from "./knowledge.mjs";
 
 export const config = { path: "/api/chat" };
 
-const MODEL = process.env.CHAT_MODEL || "claude-opus-5-5";
+// Haiku keeps the chat inexpensive. Set CHAT_MODEL in Netlify (e.g. claude-opus-5-5) to change it.
+const MODEL = process.env.CHAT_MODEL || "claude-haiku-5-5";
+// Server-side refusal fallback is offered on these models, not on Haiku.
+const HAS_FALLBACK = /^claude-(opus-5-5|sonnet-5-5|fable-5-[12])$/.test(MODEL);
 const PHONE = "228-864-4512";
 const MAX_TURNS = 12; // messages kept from the conversation
 const MAX_CHARS = 600; // per visitor message
@@ -81,15 +84,18 @@ export async function handle(req, client) {
     async start(controller) {
       let sent = false;
       try {
-        const reply = client.beta.messages.stream({
+        const params = {
           model: MODEL,
           max_tokens: 1500, // short chat replies; keeps cost per message low
           output_config: { effort: "low" },
-          betas: ["server-side-fallback-2026-07-01"],
-          fallbacks: "default",
-          system: [{ type: "text", text: INSTRUCTIONS, cache_control: { type: "ephemeral", ttl: "1h" } }],
+          // Default 5-minute cache: covers follow-up questions in a conversation
+          // without paying the higher one-hour cache price on a low-traffic site.
+          system: [{ type: "text", text: INSTRUCTIONS, cache_control: { type: "ephemeral" } }],
           messages,
-        });
+        };
+        const reply = HAS_FALLBACK
+          ? client.beta.messages.stream({ ...params, betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" })
+          : client.messages.stream(params);
         for await (const event of reply) {
           if (event.type === "content_block_delta" && event.delta.type === "text_delta") {
             controller.enqueue(encoder.encode(event.delta.text));
