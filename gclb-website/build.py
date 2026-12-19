@@ -14,7 +14,9 @@ becomes site/wound-care/index.html (served at /wound-care/).
 Usage:  python3 build.py        (writes ./site)
 """
 import json
+import os
 import re
+import sys
 from html.parser import HTMLParser
 import shutil
 from pathlib import Path
@@ -22,6 +24,11 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 OUT = ROOT / "site"
+
+# Launch switch. Draft builds (default) are hidden from search engines.
+# GO_LIVE=1 python3 build.py  (or set GO_LIVE=1 in Netlify) builds the public site:
+# indexing on, sitemap, canonical links, and the build FAILS while placeholders remain.
+LIVE = os.environ.get("GO_LIVE") == "1"
 
 SITE = {
     "name": "Gulf Coast Limb and Brace",
@@ -97,17 +104,19 @@ def nav_html(active):
     return "\n".join(items)
 
 
-def render(meta, body):
+def render(meta, body, canonical="/"):
     s = SITE
     title = meta.get("title", s["name"])
     full_title = title if s["name"] in title else f"{title} | {s['name']}"
     desc = meta.get("description", "")
+    head_robots = (f'<link rel="canonical" href="{s["url"]}{canonical}">' if LIVE
+                   else '<meta name="robots" content="noindex, nofollow"><!-- draft build: GO_LIVE=1 makes it public -->')
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow"><!-- DRAFT: remove before launch -->
+{head_robots}
 <title>{full_title}</title>
 <meta name="description" content="{desc}">
 <link rel="icon" href="/assets/gclb-icon.png">
@@ -212,6 +221,23 @@ def parse(text):
     return meta, body
 
 
+# Things that must not go public: draft notes and photo/video placeholders.
+PLACEHOLDER_RE = re.compile(r'class="(?:draft-note|placeholder)[^"]*"[^>]*>\s*(?:<strong>)?([^<]{0,60})')
+
+
+def write_robots_and_sitemap(urls):
+    if LIVE:
+        robots = f"User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE['url']}/sitemap.xml\n"
+        entries = "".join(f"  <url><loc>{SITE['url']}{u}</loc></url>\n" for u in sorted(set(urls))
+                           if not u.startswith("/contact/thanks"))
+        (OUT / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + "</urlset>\n")
+    else:
+        robots = "User-agent: *\nDisallow: /\n"
+    (OUT / "robots.txt").write_text(robots)
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -220,6 +246,7 @@ def main():
     for name in ("gclb-icon.png", "gclb-logo-web.png"):
         shutil.copy(ROOT / "assets" / "brand" / name, OUT / "assets" / name)
     count = 0
+    urls, problems = [], []
     for page in sorted((SRC / "pages").rglob("*.html")):
         rel = page.relative_to(SRC / "pages")
         if rel.name != "index.html" and rel.name != "404.html":
@@ -227,9 +254,22 @@ def main():
         meta, body = parse(page.read_text())
         dest = OUT / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(render(meta, body))
+        url_path = "/" if rel.as_posix() == "index.html" else "/" + rel.parent.as_posix().strip("/") + "/"
+        html = render(meta, body, url_path)
+        dest.write_text(html)
         count += 1
+        if rel.name != "404.html":
+            urls.append(url_path)
+        if LIVE:
+            for found in PLACEHOLDER_RE.findall(html):
+                problems.append((page.relative_to(SRC / "pages").as_posix(), found))
     print(f"Built {count} pages into {OUT}")
+    write_robots_and_sitemap(urls)
+    if LIVE and problems:
+        print("\nGO_LIVE build blocked: placeholders still on the site:")
+        for pg, what in problems:
+            print(f"  - {pg}: {what}")
+        sys.exit(1)
     write_chat_knowledge()
 
 
